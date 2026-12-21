@@ -1,0 +1,664 @@
+{
+  "name": "Dilemma 4x6 (lucky_studio)",
+  "vendorId": "0xAFC5",
+  "productId": "0xBFC5",
+  "matrix": {
+    "rows": 10,
+    "cols": 6
+  },
+  "customKeycodes": [
+    {
+      "name": "Default DPI Forward",
+      "title": "Default DPI Forward",
+      "shortName": "DPI+"
+    },
+    {
+      "name": "Default DPI Reverse",
+      "title": "Default DPI Reverse",
+      "shortName": "DPI-"
+    },
+    {
+      "name": "Sniping DPI Forward",
+      "title": "Sniping DPI Forward",
+      "shortName": "Sniping+"
+    },
+    {
+      "name": "Sniping DPI Reverse",
+      "title": "Sniping DPI Reverse",
+      "shortName": "Sniping-"
+    },
+    {
+      "name": "Sniping Mode",
+      "title": "Sniping Mode",
+      "shortName": "SnipeMO"
+    },
+    {
+      "name": "Sniping Toggle",
+      "title": "Sniping Toggle",
+      "shortName": "SnipeTG"
+    },
+    {
+      "name": "Dragscroll Mode",
+      "title": "Dragscroll Mode",
+      "shortName": "DragScl"
+    },
+    {
+      "name": "Dragscroll Toggle",
+      "title": "Dragscroll Toggle",
+      "shortName": "DragTog"
+    }
+  ],
+  "keycodes": [
+    "qmk_lighting"
+  ],
+  "layouts": {
+    "keymap": [
+      [
+        "0,0",
+        "0,1",
+        "0,2",
+        "0,3",
+        "0,4",
+        "0,5",
+        {
+          "x": 2
+        },
+        "5,0",
+        "5,1",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5"
+      ],
+      [
+        "1,0",
+        "1,1",
+        "1,2",
+        "1,3",
+        "1,4",
+        "1,5",
+        {
+          "x": 2
+        },
+        "6,0",
+        "6,1",
+        "6,2",
+        "6,3",
+        "6,4",
+        "6,5"
+      ],
+      [
+        "2,0",
+        "2,1",
+        "2,2",
+        "2,3",
+        "2,4",
+        "2,5",
+        {
+          "x": 2
+        },
+        "7,0",
+        "7,1",
+        "7,2",
+        "7,3",
+        "7,4",
+        "7,5"
+      ],
+      [
+        "3,0",
+        "3,1",
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        {
+          "x": 2
+        },
+        "8,0",
+        "8,1",
+        "8,2",
+        "8,3",
+        "8,4",
+        "8,5"
+      ],
+      [
+        {
+          "x": 2.5
+        },
+        "4,1\n\n\n\n\n\n\n\n\ne0",
+        "4,3",
+        "4,4",
+        "4,5",
+        {
+          "x": 1
+        },
+        "9,0",
+        "9,1",
+        "9,2",
+        "9,4\n\n\n\n\n\n\n\n\ne1"
+      ]
+    ]
+  },
+  "menus": [
+    "qmk_rgb_matrix",
+    {
+      "label": "Dilemma settings",
+      "content": [
+        {
+          "label": "RGB",
+          "content": [
+            {
+              "label": "Turn RGB off when idle (no keys, encoder or trackpad)",
+              "type": "toggle",
+              "content": [
+                "id_rgb_timeout_enable",
+                0,
+                1
+              ]
+            },
+            {
+              "label": "Idle time before RGB turns off",
+              "type": "dropdown",
+              "options": [
+                [
+                  "1 min",
+                  1
+                ],
+                [
+                  "2 min",
+                  2
+                ],
+                [
+                  "3 min",
+                  3
+                ],
+                [
+                  "5 min (default)",
+                  5
+                ],
+                [
+                  "10 min",
+                  10
+                ],
+                [
+                  "15 min",
+                  15
+                ],
+                [
+                  "20 min",
+                  20
+                ],
+                [
+                  "30 min",
+                  30
+                ],
+                [
+                  "45 min",
+                  45
+                ],
+                [
+                  "60 min",
+                  60
+                ]
+              ],
+              "content": [
+                "id_rgb_timeout_min",
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Cursor",
+          "content": [
+            {
+              "label": "Cursor speed at start (percent of normal; DPI keys change it until unplug)",
+              "type": "dropdown",
+              "options": [
+                [
+                  "50 %",
+                  5
+                ],
+                [
+                  "60 %",
+                  6
+                ],
+                [
+                  "70 %",
+                  7
+                ],
+                [
+                  "80 %",
+                  8
+                ],
+                [
+                  "90 %",
+                  9
+                ],
+                [
+                  "100 % (default)",
+                  10
+                ],
+                [
+                  "120 %",
+                  12
+                ],
+                [
+                  "150 %",
+                  15
+                ],
+                [
+                  "200 %",
+                  20
+                ],
+                [
+                  "250 %",
+                  25
+                ],
+                [
+                  "300 %",
+                  30
+                ]
+              ],
+              "content": [
+                "id_cursor_percent_x10",
+                0,
+                9
+              ]
+            },
+            {
+              "label": "Sniping speed (percent of normal, while the sniping key is active)",
+              "type": "dropdown",
+              "options": [
+                [
+                  "10 %",
+                  10
+                ],
+                [
+                  "15 %",
+                  15
+                ],
+                [
+                  "20 %",
+                  20
+                ],
+                [
+                  "25 %",
+                  25
+                ],
+                [
+                  "30 %",
+                  30
+                ],
+                [
+                  "35 % (default)",
+                  35
+                ],
+                [
+                  "40 %",
+                  40
+                ],
+                [
+                  "50 %",
+                  50
+                ]
+              ],
+              "content": [
+                "id_sniping_percent",
+                0,
+                5
+              ]
+            },
+            {
+              "label": "Circular scroll (circle along the trackpad edge to scroll)",
+              "type": "toggle",
+              "content": [
+                "id_circular_scroll",
+                0,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Drag scroll",
+          "content": [
+            {
+              "label": "Base speed: trackpad counts per wheel notch (higher = slower)",
+              "type": "dropdown",
+              "options": [
+                [
+                  "10",
+                  10
+                ],
+                [
+                  "25",
+                  25
+                ],
+                [
+                  "50",
+                  50
+                ],
+                [
+                  "75",
+                  75
+                ],
+                [
+                  "100 (default)",
+                  100
+                ],
+                [
+                  "125",
+                  125
+                ],
+                [
+                  "150",
+                  150
+                ],
+                [
+                  "175",
+                  175
+                ],
+                [
+                  "200",
+                  200
+                ],
+                [
+                  "250",
+                  250
+                ]
+              ],
+              "content": [
+                "id_drag_divisor",
+                0,
+                3
+              ]
+            },
+            {
+              "label": "Acceleration starts above this movement per report (0 = always)",
+              "type": "dropdown",
+              "options": [
+                [
+                  "0",
+                  0
+                ],
+                [
+                  "1",
+                  1
+                ],
+                [
+                  "2",
+                  2
+                ],
+                [
+                  "3 (default)",
+                  3
+                ],
+                [
+                  "4",
+                  4
+                ],
+                [
+                  "5",
+                  5
+                ],
+                [
+                  "6",
+                  6
+                ],
+                [
+                  "8",
+                  8
+                ],
+                [
+                  "10",
+                  10
+                ],
+                [
+                  "15",
+                  15
+                ],
+                [
+                  "20",
+                  20
+                ]
+              ],
+              "content": [
+                "id_drag_accel_free",
+                0,
+                6
+              ]
+            },
+            {
+              "label": "Acceleration strength: extra speed per count above that",
+              "type": "dropdown",
+              "options": [
+                [
+                  "0 %",
+                  0
+                ],
+                [
+                  "2 %",
+                  2
+                ],
+                [
+                  "5 %",
+                  5
+                ],
+                [
+                  "10 % (default)",
+                  10
+                ],
+                [
+                  "15 %",
+                  15
+                ],
+                [
+                  "20 %",
+                  20
+                ],
+                [
+                  "30 %",
+                  30
+                ],
+                [
+                  "50 %",
+                  50
+                ]
+              ],
+              "content": [
+                "id_drag_accel_gain",
+                0,
+                7
+              ]
+            },
+            {
+              "label": "Maximum extra speed when moving fast",
+              "type": "dropdown",
+              "options": [
+                [
+                  "+0 %",
+                  0
+                ],
+                [
+                  "+100 %",
+                  10
+                ],
+                [
+                  "+200 %",
+                  20
+                ],
+                [
+                  "+300 % (default)",
+                  30
+                ],
+                [
+                  "+400 %",
+                  40
+                ],
+                [
+                  "+500 %",
+                  50
+                ],
+                [
+                  "+600 %",
+                  60
+                ],
+                [
+                  "+800 %",
+                  80
+                ],
+                [
+                  "+1000 %",
+                  100
+                ]
+              ],
+              "content": [
+                "id_drag_accel_max_x10",
+                0,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Auto mouse layer",
+          "content": [
+            {
+              "label": "Switch to the mouse layer while touching the trackpad",
+              "type": "toggle",
+              "content": [
+                "id_auto_mouse_enable",
+                0,
+                10
+              ]
+            },
+            {
+              "label": "Mouse layer to switch on (layer index)",
+              "type": "dropdown",
+              "options": [
+                [
+                  "Layer 1",
+                  1
+                ],
+                [
+                  "Layer 2",
+                  2
+                ],
+                [
+                  "Layer 3 (default)",
+                  3
+                ]
+              ],
+              "content": [
+                "id_auto_mouse_layer",
+                0,
+                13
+              ]
+            },
+            {
+              "label": "Time the mouse layer stays on after the last movement",
+              "type": "dropdown",
+              "options": [
+                [
+                  "250 ms",
+                  25
+                ],
+                [
+                  "400 ms",
+                  40
+                ],
+                [
+                  "500 ms",
+                  50
+                ],
+                [
+                  "650 ms (default)",
+                  65
+                ],
+                [
+                  "800 ms",
+                  80
+                ],
+                [
+                  "1000 ms",
+                  100
+                ],
+                [
+                  "1200 ms",
+                  120
+                ],
+                [
+                  "1500 ms",
+                  150
+                ]
+              ],
+              "content": [
+                "id_auto_mouse_time_x10",
+                0,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Keys",
+          "content": [
+            {
+              "label": "Hold time of mod-tap keys (home row mods)",
+              "type": "dropdown",
+              "options": [
+                [
+                  "150 ms",
+                  15
+                ],
+                [
+                  "180 ms",
+                  18
+                ],
+                [
+                  "200 ms",
+                  20
+                ],
+                [
+                  "220 ms",
+                  22
+                ],
+                [
+                  "250 ms (default)",
+                  25
+                ],
+                [
+                  "280 ms",
+                  28
+                ],
+                [
+                  "300 ms",
+                  30
+                ],
+                [
+                  "350 ms",
+                  35
+                ],
+                [
+                  "400 ms",
+                  40
+                ],
+                [
+                  "500 ms",
+                  50
+                ]
+              ],
+              "content": [
+                "id_tapping_term_x10",
+                0,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
